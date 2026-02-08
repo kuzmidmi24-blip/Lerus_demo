@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <rect width="48" height="48" rx="10" fill="url(#lerus-bg)"/>
+  <path d="M16 14v20h5V22c0-2.2 1.4-3.8 3.8-3.8s3.7 1.6 3.7 3.8V34h5V22c0-5.2-3.2-8.8-8.5-8.8S16 16.8 16 22V14z" fill="white"/>
+  <defs>
+    <linearGradient id="lerus-bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="hsl(185, 70%, 50%)"/>
+      <stop offset="1" stop-color="hsl(210, 55%, 40%)"/>
+    </linearGradient>
+  </defs>
+</svg>
